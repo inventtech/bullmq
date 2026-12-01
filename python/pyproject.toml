@@ -22,7 +22,7 @@ keywords = ["python", "bullmq", "queues"]
 dependencies = [
     "redis >= 5.0.0, < 6",
     "msgpack >= 1.0.0, < 2",
-    "semver >= 2.13.0, < 3"
+    "semver >= 2.13.0, < 4"
 ]
 
 [project.optional-dependencies]
